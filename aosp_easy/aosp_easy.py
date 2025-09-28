@@ -12,9 +12,12 @@ def main():
     elif mode == "service":
         from .create_service import main as create_service_main
         create_service_main()
+    elif mode == "bp_analysis":
+        from .bp_dep_visualizer import main as bp_analysis_main
+        bp_analysis_main()
     else:
         print("错误：参数错误")
-        print("usage: aosp_easy [app|service]")
+        print("usage: aosp_easy [app|service|bp_analysis]")
         sys.exit(1)
 
 if __name__ == "__main__":
